@@ -1,0 +1,98 @@
+Per our discussions this list of functional descriptions for the menu structure and wizard components of MuseumMind V2 is designed to be used with corresponding screenshots to ensure that the replication of layouts, features and functionality from MuseumMind V1 are faithfully duplicated in the V2 version we are working on. For ease of reference the file titles and descriptors in this document are identical to the file names of the screen capture. 
+
+Each descriptor has the following elements:
+Feature/Function description - provides detailed descriptions of what each of the interface elements in the screen capture image does, the underlying data if any and how it relates to other components in the system
+Changes - changes to feature functions and description of the changes in functionality, position in the app and other relevant information
+
+Given the challenges we encountered in our recent attempt to duplicate the Branding page i want to follow the following process:
+
+Each screenshot/descriptor set is processed separately
+You analyze the descriptor and provide a list of things you are going to change
+You analyze the screenshot and create a detailed and methodical process that ensures accurate duplication of the interface elements, their positions and dimensions. This will help us avoid the issues yesterday where you, for whatever reason, created interfaces that were significantly different from the actual screenshots. I dont know why this happened, but i need you to carefully review what you plan to do with the architect to make sure the duplication is done right the first time
+Unless otherwise specified in the Changes section replicate the screenshot layout and preserve the underlying functionality 
+If i am asking for changes to the interface layout you provide me with a detailed description of the resulting interface, describing what the finished version looks like
+We will review the results and i will ask for changes if required until we have it right
+I will then tell you to make the changes and move on to the next screenshots
+
+Note: I believe that in the current implemetation branding for the application layout and display templates in the Configure section use a common branding database structure. I have move branding for application layout to the System menu and as a result the template branding needs to be decoupled from the application branding functionality.
+
+Descriptors
+The following sections document the screenshot descriptor pairs needed to replicate the V1 interfaces in V2
+
+Menus-Project-Dashboard
+Feature/Function description - the Projects shows the cards for each created project. The screenshot layout can be reproduced as it is 
+Changes - Please make the following changes:
+Delete the microphone icon in each card
+Menus-Search
+Feature/Function description - allows users to query the database and get answers back. 
+Changes - Please make the following changes:
+Change the name from Search to Review. 
+Integrate a pulldown menu below the search box with all of the questions for youve generated in the project set up so users can review answers.
+Post the answers in a text box just below the menu.
+Menus- Admin- Branding
+Feature/Function description - allows admins to manage the branding in the app. the feature functionality should be duplicated as is but moved into the System menu as we will only have a Positive Friction branding. 
+Changes - Please make the following changes:
+Delete the Branding tab and move the branding page into the System menu
+Create  new tab to the left of the Analytics tab in the System menu
+Menus-Admin-Account- Profile
+Feature/Function description - displays information related to each individual museum account
+Changes - Please make the following changes:
+Delete the Branding tab  in the top tab array. 
+Menus-Admin-Account-Security
+Feature/Function description - displays information related to security settings for admins of each individual museum account
+Changes - Please make the following changes:
+Delete the Branding tab  in the top tab array. 
+Menus-Admin-Account-Notifications
+Feature/Function description -displays information related to emails sent to the admins of each individual museum account
+Changes - - Please make the following changes:
+Delete the Branding tab  in the top tab array. 
+Menus-Admin-System
+Feature/Function description - displays system level information for Positive Friction Staff related to system performance, configuration, data quality and status
+Changes - Please make the following changes:
+Delete the Branding tab in the top menu 
+Create a new  Branding tab to the left of the Analytics tab in the System
+ Link it to the repositioned branding page
+Menus- Help
+Feature/Function description - provides detailed text end user documentation for the system
+Changes - no changes
+Wizard-Create Project
+Feature/Function description - displays the fields required to create a project. Allows users to define the project type and presents them with fields for filling out specific attributes like artists names related to the project
+Changes - Please make the following changes:
+Add a progress bar to this page with Create Project hi-lighted
+Remove the language drop down menu
+Wizard-Upload&Interview-Interview
+Feature/Function description - displays the interface for project interviews
+Changes - Please make the following changes:
+When users select the Voice icon record and store enough samples to use in cloning their voice with ElevenLabs
+Wizard-Unpload&Interview- Document Library 
+Feature/Function description -  displays the interface for uploading documents for indexing 
+Changes - Please add a Flush All button similar ot the one on the URL Crawling page that deletes all of the uploaded documents - this is for testing purposes and will not be featured in the production version
+Wizard-Upload&Interview-URL Crawling
+Feature/Function description - displays the interface for uploading URLs for indexing 
+Changes - no changes
+Wizard-Content Programming - Light box
+Feature/Function description -  interface designed to allow users to upload and organize images for exhibits and collections
+Changes- Please make the following changes:
+Create a bulk upload feature that allows museums to bulk upload jpeg images and resizes them so that they work in the current layout
+Wizard-Configure-Dashboard
+Feature/Function description - displays the dashboard for selecting presentation models 
+Changes - no changes
+Wizard- Configure-Select Template
+Feature/Function description - displays the dashboard for selecting presentation templates 
+Changes - no changes
+​​Wizard-Configure-Apply Branding
+Feature/Function description -displays the dashboard for managing branding for  presentation templates 
+Changes - no changes
+Wizard-Configure-Generate Code
+Feature/Function description - displays a range of embed codes associated with selected templates
+Changes - no changes
+Wizard-Distribute-Layout 
+Feature/Function description - displays a range of distribution alternatives
+Changes - no changes
+Wizard-Configure-Generate Code
+Feature/Function description - displays a range of distribution alternatives
+Changes - please make the following changes
+Delete the Code Tab
+Wizard-Distribute-Integrate
+Feature/Function description - displays a range of integration alternatives
+Changes - no changes
