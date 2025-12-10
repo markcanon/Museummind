@@ -4,7 +4,7 @@ hidden = [".config", ".git", "generated-icon.png", "node_modules", "dist"]
 
 [nix]
 channel = "stable-24_05"
-packages = ["ffmpeg", "molly-guard"]
+packages = ["ffmpeg", "molly-guard", "openssh"]
 
 [deployment]
 deploymentTarget = "autoscale"
